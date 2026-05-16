@@ -1,0 +1,17 @@
+# Python 3.11 or 3.12 required (3.13+ not supported by mmcv/mmpose)
+# Install PyTorch separately before this file:
+#   pip install torch torchvision torchaudio --index-url https://download.pytorch.org/whl/cu121
+
+torch>=2.2
+torchvision
+torchaudio
+opencv-python
+numpy
+f5-tts
+openai-whisper
+huggingface-hub
+pyttsx3        # fallback TTS if f5-tts is unavailable
+PyYAML
+diffusers      # required by MuseTalk
+mmengine       # required by MuseTalk (mmpose dependency)
+gdown          # for downloading face-parse-bisent weights
